@@ -1,16 +1,34 @@
 #!/usr/bin/env python3
 """
-Compute height_mm and slope_deg for each tracked point.
+compute_3d.py — Add CT-derived height_mm and slope_deg to per-frame tracking data.
+
+Registers 2D video pixel coordinates onto the CT-derived 3D coral surface mesh
+using a slit-anchored alignment pipeline, then samples surface height and local
+slope from a 600×600 interpolated heightmap.
 
 Transform pipeline (per video):
   video px (vx, vy)
-    → offset from coral circle center
-    → scale by mu_per_px = mm_per_px × (mesh_r_mu / coral_r_mm)
-    → rotate to align video slit axis → mesh slit axis
+    → offset from coral circle centre
+    → scale by mm_per_px (from known coral radius vs. annotated circle fit)
+    → rotate to align video oral-slit axis → mesh oral-slit axis
     → translate to mesh centroid
-    → look up height_mm + slope_deg from CT heightmap
+    → interpolate height_mm + slope_deg from CT heightmap (600×600 grid)
 
-Output: detail_points_v3_3d.csv  (height_mm and slope_deg filled in)
+Input:
+  coral_output/detail_points_v3.csv    — per-frame 2D data (built by build_dataset.py)
+  coral_output/annotations_v3/*.json   — mm_per_px and slit orientation per video
+  coral_output/mesh_anchors.json       — 3D mesh slit + centroid coordinates
+  coral_output/radius_measured.json    — individual coral radii (mm)
+  EXPO Papar/3D_Output_final/*.obj     — CT-derived 3D mesh files (one per individual)
+
+Output:
+  coral_output/detail_points_v3_3d.csv — input CSV with height_mm and slope_deg added
+
+Usage:
+  python compute_3d.py
+
+Note: Update MESH_DIR path constant to the location of your .obj mesh files.
+Paper reference: §2.3 (3D morphological characterisation), §3.6 (Surface slope)
 """
 import os, json, math, re
 import numpy as np

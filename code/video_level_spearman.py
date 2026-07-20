@@ -1,7 +1,28 @@
 #!/usr/bin/env python3
 """
-案①: 動画レベルSpearman ρ + Wilcoxon signed-rank test
-擬似反復を解消した正当な統計分析
+video_level_spearman.py — Within-video temporal trend analysis (§3.5).
+
+For each video, computes the Spearman correlation between normalised frame
+position (0 → 1 within the session) and per-frame transport speed (mm s⁻¹),
+yielding a per-video trend coefficient ρ. Tests whether the distribution of
+per-video ρ values differs significantly from zero using a Wilcoxon signed-rank
+test, avoiding pseudoreplication across frames.
+
+Result reported in paper: 80 of 116 videos (69%) showed a positive
+(accelerating) within-session trend; Wilcoxon p < 0.0001, mean ρ = +0.232 ± 0.424.
+One video with only 2 annotated frames (1 speed interval) was excluded.
+
+Input:
+  coral_output/detail_points_v3_3d.csv — per-frame tracking data
+
+Output:
+  printed summary statistics and Wilcoxon test result
+  figure: distribution of per-video Spearman ρ coefficients
+
+Usage:
+  python video_level_spearman.py
+
+Paper reference: §3.5 (Speed acceleration over time)
 """
 import pandas as pd
 import numpy as np

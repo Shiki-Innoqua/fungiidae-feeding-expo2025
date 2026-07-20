@@ -1,9 +1,30 @@
 #!/usr/bin/env python3
 """
-サンゴ給餌解析 Phase 2-5 パイプライン
-Goal ①: 2D軌跡 → 3Dメッシュ上に重心曲線 + 帯を描画（論文用静止画）
-Goal ②: 時刻 × 高さ グラフ
-Goal ③: ひだ（中隔）検出 → 帯との交差分析
+coral_3d_pipeline.py — 3D trajectory visualisation pipeline (exploratory).
+
+Projects 2D food-particle tracking trajectories onto the CT-derived 3D coral
+surface mesh and generates visualisation figures used during analysis.
+
+Goals:
+  1. 2D trajectory → 3D mesh overlay (centre-of-mass path + contact band)
+  2. Time × height profile plot
+  3. Septal ridge detection and crossing analysis
+
+Note: This script was used for exploratory 3D visualisation during data analysis.
+The production 3D slope computation used in the final statistical analysis
+is compute_3d.py.
+
+Input:
+  coral_output/*_trajectory.csv        — per-video 2D tracking trajectory
+  EXPO Papar/3D_Output_final/*.obj     — CT-derived 3D mesh files
+  coral_output/mesh_anchors.json
+  coral_output/video_anchors.json
+
+Output:
+  coral_output/*_3d_trajectory.png
+  coral_output/*_height_profile.png
+
+Paper reference: §2.3 (3D morphological characterisation)
 """
 
 import os, sys, csv, json

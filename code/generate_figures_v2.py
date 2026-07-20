@@ -1,7 +1,33 @@
 #!/usr/bin/env python3
 """
-Generate ALL figures and tables for coral feeding paper.
-Output → /Users/apple/coral_output/Fig_260719/
+generate_figures_v2.py — Generate all figures and tables for Takeuchi et al. (submitted).
+
+Output directory: coral_output/Fig_260719/  (PDF + PNG for each figure)
+
+Figures produced:
+  Fig. 1   Study setup: aquarium, coral, citizen science protocol
+  Fig. 2   Food particle group properties (mass, area, stress distributions)
+  Fig. 3   Tilt effect on transport speed (0° vs. 90°, per individual)
+  Fig. 4   Food mass and footprint area fixed-effects models
+  Fig. 5   Mechanical stress (left) and CT surface slope (right) analyses
+  Fig. 6   Citizen science survey results (satisfaction, NPS, open themes)
+  Fig. S1  Sensitivity analysis: robustness to temporal segment number (N)
+
+Tables produced:
+  Table 1  Food particle group properties (mean ± SD)
+  Table 2  Individual-level mean transport speeds and orientation direction
+
+Input:
+  coral_output/summary_v3.csv
+  coral_output/detail_points_v3_3d.csv
+  annotations_v3/*.json
+  Survey Excel file (see SURVEY_XLSX path constant)
+
+Usage:
+  python generate_figures_v2.py
+
+Note: Update path constants at the top of this file to match your environment.
+Paper reference: all figures in §3 (Results)
 """
 import os, json, math
 import numpy as np

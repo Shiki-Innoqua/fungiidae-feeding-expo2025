@@ -1,7 +1,30 @@
 #!/usr/bin/env python3
 """
-Statistical analyses for coral feeding paper (v3 dataset).
-Sections 3.1–3.5.
+analyze_v3.py — Main statistical analysis for Takeuchi et al. (submitted).
+
+Reproduces all statistical results reported in §3.1–3.5 of the paper.
+Results are printed to stdout in section order.
+
+Input:
+  coral_output/summary_v3.csv          — per-video summary (built by build_dataset.py)
+  coral_output/detail_points_v3_3d.csv — per-frame data with CT-derived slope
+                                         (built by compute_3d.py)
+
+Analyses:
+  §3.1  Data overview: n videos, group/tilt/individual distributions
+  §3.2  Tilt effect (0° vs. 90°): Wilcoxon signed-rank, Mann-Whitney U,
+         paired Cohen's d, per-individual direction
+  §3.3  Food mass & footprint area: single-predictor and joint OLS
+         with individual + tilt fixed effects; Spearman correlations
+  §3.4  Mechanical stress (mass ÷ area): Spearman + fixed-effects OLS
+  §3.5  CT surface slope: Mann-Whitney U (0° vs. 90° positions)
+         Within-video temporal trend: per-video Spearman ρ + Wilcoxon
+
+Usage:
+  python analyze_v3.py
+
+Note: Update SUMMARY_CSV / DETAIL_CSV path constants to match your environment.
+Paper reference: §2.5 (Statistical analysis) and §3 (Results)
 """
 import os, json, math
 import numpy as np

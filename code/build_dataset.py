@@ -1,13 +1,30 @@
 #!/usr/bin/env python3
 """
-Build detail_points_v3.csv and summary_v3.csv from annotations_v3 JSONs.
+build_dataset.py — Build per-frame and per-video analysis datasets.
 
-Each JSON covers one video; speed is computed between consecutive valid
-(non-excluded) interval frames (FRAME_INTERVAL = 15 s apart).
+Reads all annotation JSONs from annotations_v3/, computes transport speed
+between consecutive valid (non-excluded) frames (FRAME_INTERVAL = 15 s),
+and joins with per-video weight, food area, and coral size measurements.
 
-Per-video weight and area come from video_weights.json / food_area.json
-(actual measurements, not group averages).
-stress_Pa = weight_g * 9810 / food_area_mm2   [Pa]
+Input:
+  annotations_v3/*.json    — per-video manual annotations (vx, vy per frame)
+  radius_measured.json     — individual coral radii (mm)
+  video_weights.json       — per-video food particle wet mass (g)
+  food_area.json           — per-video food particle footprint area (mm²)
+
+Output:
+  detail_points_v3.csv     — one row per annotated frame
+                             (speed_mm_s, cum_dist_mm, tilt_deg, weight_g, …)
+  summary_v3.csv           — one row per video
+                             (avg_speed_mm_s, total_dist_mm, n_points, stress_Pa, …)
+
+Note: stress_Pa = weight_g × 9807 / food_area_mm2  [Pa]
+      Per-video measured values (not group-level targets) are used throughout.
+
+Usage:
+  python build_dataset.py
+
+Paper reference: §2.5 (Data processing and statistical analysis)
 """
 import os, json, math, re
 import pandas as pd
