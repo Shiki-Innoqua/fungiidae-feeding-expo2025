@@ -2,7 +2,7 @@
 
 **Analysis code and data for:**
 
-> Takeuchi S, Ueda M, Nakahara Y, Kaneda H, Masuda N, Matsuura K, Igarashi T, Shimano H, Kakehashi S, Inoue J (submitted). Food morphology and orientation effects on ciliary transport in fungiid corals: insights from a citizen science programme at EXPO 2025 Osaka. *People and Nature*.
+> Takeuchi S, Ueda M, Nakahara Y, Kaneda H, Masuda N, Matsuura K, Igarashi T, Shimano H, Kakehashi S, Inoue J (submitted). Children as citizen scientists at EXPO 2025 Osaka deliver the first quantitative study of mushroom coral feeding mechanics: food placement angle and mass govern ciliary-mucus transport in Fungiidae. *People and Nature*.
 
 ---
 
@@ -114,7 +114,7 @@ python code/analyze_v3.py          # Statistical analysis
 
 ## Citation / 引用
 
-> Takeuchi S, Ueda M, Nakahara Y, Kaneda H, Masuda N, Matsuura K, Igarashi T, Shimano H, Kakehashi S, Inoue J (submitted). Food morphology and orientation effects on ciliary transport in fungiid corals: insights from a citizen science programme at EXPO 2025 Osaka. *People and Nature*.
+> Takeuchi S, Ueda M, Nakahara Y, Kaneda H, Masuda N, Matsuura K, Igarashi T, Shimano H, Kakehashi S, Inoue J (submitted). Children as citizen scientists at EXPO 2025 Osaka deliver the first quantitative study of mushroom coral feeding mechanics: food placement angle and mass govern ciliary-mucus transport in Fungiidae. *People and Nature*.
 
 ---
 
