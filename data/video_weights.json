@@ -1,0 +1,1055 @@
+{
+  "8 8③ B群_8_動画": {
+    "ind": 8,
+    "date": "8/8",
+    "day": 4,
+    "term": 3,
+    "stress": "応力B（90°）",
+    "weight_g": 0.7332,
+    "angle_deg": 90
+  },
+  "8 8② B群_5_動画": {
+    "ind": 5,
+    "date": "8/8",
+    "day": 4,
+    "term": 2,
+    "stress": "応力B（90°）",
+    "weight_g": 0.736,
+    "angle_deg": 90
+  },
+  "8 8① B群_2_動画": {
+    "ind": 2,
+    "date": "8/8",
+    "day": 4,
+    "term": 1,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6686,
+    "angle_deg": 90
+  },
+  "8 6③ B群_7_動画": {
+    "ind": 7,
+    "date": "8/6",
+    "day": 2,
+    "term": 3,
+    "stress": "応力B（0°）",
+    "weight_g": 0.747,
+    "angle_deg": 0
+  },
+  "8 6② B群_4_動画": {
+    "ind": 4,
+    "date": "8/6",
+    "day": 2,
+    "term": 2,
+    "stress": "応力B（0°）",
+    "weight_g": 0.7903,
+    "angle_deg": 0
+  },
+  "8 6① B群_1_動画": {
+    "ind": 1,
+    "date": "8/6",
+    "day": 2,
+    "term": 1,
+    "stress": "応力B（0°）",
+    "weight_g": 0.8093,
+    "angle_deg": 0
+  },
+  "8 7③ B群_9_動画": {
+    "ind": 9,
+    "date": "8/7",
+    "day": 3,
+    "term": 3,
+    "stress": "応力B（0°）",
+    "weight_g": 0.647,
+    "angle_deg": 0
+  },
+  "8 7② B群_6_動画": {
+    "ind": 6,
+    "date": "8/7",
+    "day": 3,
+    "term": 2,
+    "stress": "応力B（0°）",
+    "weight_g": 0.69,
+    "angle_deg": 0
+  },
+  "8 7① B群_3_動画": {
+    "ind": 3,
+    "date": "8/7",
+    "day": 3,
+    "term": 1,
+    "stress": "応力B（0°）",
+    "weight_g": 0.659,
+    "angle_deg": 0
+  },
+  "8 9②B群_4_動画": {
+    "ind": 4,
+    "date": "8/9",
+    "day": 5,
+    "term": 2,
+    "stress": "応力B（90°）",
+    "weight_g": 0.5447,
+    "angle_deg": 90
+  },
+  "8 9③B群_7_動画": {
+    "ind": 7,
+    "date": "8/9",
+    "day": 5,
+    "term": 3,
+    "stress": "応力B（90°）",
+    "weight_g": 0.5533,
+    "angle_deg": 90
+  },
+  "8 9①B群_1_動画": {
+    "ind": 1,
+    "date": "8/9",
+    "day": 5,
+    "term": 1,
+    "stress": "応力B（90°）",
+    "weight_g": 0.4583,
+    "angle_deg": 90
+  },
+  "8 10②B群_6_動画": {
+    "ind": 6,
+    "date": "8/10",
+    "day": 6,
+    "term": 2,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6442,
+    "angle_deg": 90
+  },
+  "8 10③B群_9_動画": {
+    "ind": 9,
+    "date": "8/10",
+    "day": 6,
+    "term": 3,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6695,
+    "angle_deg": 90
+  },
+  "8 10①B群_3_動画": {
+    "ind": 3,
+    "date": "8/10",
+    "day": 6,
+    "term": 1,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6797,
+    "angle_deg": 90
+  },
+  "8 17③B群_8_動画": {
+    "ind": 8,
+    "date": "8/17",
+    "day": 13,
+    "term": 3,
+    "stress": "応力B（0°）",
+    "weight_g": 0.6126,
+    "angle_deg": 0
+  },
+  "8 17①B群_2_動画": {
+    "ind": 2,
+    "date": "8/17",
+    "day": 13,
+    "term": 1,
+    "stress": "応力B（0°）",
+    "weight_g": 0.6081,
+    "angle_deg": 0
+  },
+  "8 17②B群_5_動画": {
+    "ind": 5,
+    "date": "8/17",
+    "day": 13,
+    "term": 2,
+    "stress": "応力B（0°）",
+    "weight_g": 0.6711,
+    "angle_deg": 0
+  },
+  "8 16③B群_9_動画": {
+    "ind": 9,
+    "date": "8/16",
+    "day": 12,
+    "term": 3,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6726,
+    "angle_deg": 90
+  },
+  "8 16①B群_3_動画": {
+    "ind": 3,
+    "date": "8/16",
+    "day": 12,
+    "term": 1,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6849,
+    "angle_deg": 90
+  },
+  "8 16②B群_6_動画": {
+    "ind": 6,
+    "date": "8/16",
+    "day": 12,
+    "term": 2,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6513,
+    "angle_deg": 90
+  },
+  "8 11②B群_5_動画": {
+    "ind": 5,
+    "date": "8/11",
+    "day": 7,
+    "term": 2,
+    "stress": "応力B（0°）",
+    "weight_g": 0.5159,
+    "angle_deg": 0
+  },
+  "8 11③B群_8_動画": {
+    "ind": 8,
+    "date": "8/11",
+    "day": 7,
+    "term": 3,
+    "stress": "応力B（0°）",
+    "weight_g": 0.5214,
+    "angle_deg": 0
+  },
+  "8 11①B群_2_動画": {
+    "ind": 2,
+    "date": "8/11",
+    "day": 7,
+    "term": 1,
+    "stress": "応力B（0°）",
+    "weight_g": 0.4998,
+    "angle_deg": 0
+  },
+  "8 5③ B群_8_動画": {
+    "ind": 8,
+    "date": "8/5",
+    "day": 1,
+    "term": 3,
+    "stress": "応力B（0°）",
+    "weight_g": 0.4766,
+    "angle_deg": 0
+  },
+  "8 5① B群_2_動画": {
+    "ind": 2,
+    "date": "8/5",
+    "day": 1,
+    "term": 1,
+    "stress": "応力B（0°）",
+    "weight_g": 0.4519,
+    "angle_deg": 0
+  },
+  "8 5② B群_5_動画": {
+    "ind": 5,
+    "date": "8/5",
+    "day": 1,
+    "term": 2,
+    "stress": "応力B（0°）",
+    "weight_g": 0.4306,
+    "angle_deg": 0
+  },
+  "8 14②B群_5_動画": {
+    "ind": 5,
+    "date": "8/14",
+    "day": 10,
+    "term": 2,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6742,
+    "angle_deg": 90
+  },
+  "8 14①B群_2_動画": {
+    "ind": 2,
+    "date": "8/14",
+    "day": 10,
+    "term": 1,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6378,
+    "angle_deg": 90
+  },
+  "8 14③B群_8_動画": {
+    "ind": 8,
+    "date": "8/14",
+    "day": 10,
+    "term": 3,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6051,
+    "angle_deg": 90
+  },
+  "8 13①B群_3_動画": {
+    "ind": 3,
+    "date": "8/13",
+    "day": 9,
+    "term": 1,
+    "stress": "応力B（0°）",
+    "weight_g": 0.6893,
+    "angle_deg": 0
+  },
+  "8 13③B群_9_動画": {
+    "ind": 9,
+    "date": "8/13",
+    "day": 9,
+    "term": 3,
+    "stress": "応力B（0°）",
+    "weight_g": 0.6858,
+    "angle_deg": 0
+  },
+  "8 13②B群_6_動画": {
+    "ind": 6,
+    "date": "8/13",
+    "day": 9,
+    "term": 2,
+    "stress": "応力B（0°）",
+    "weight_g": 0.7347,
+    "angle_deg": 0
+  },
+  "8 12①B群_1_動画": {
+    "ind": 1,
+    "date": "8/12",
+    "day": 8,
+    "term": 1,
+    "stress": "応力B（0°）",
+    "weight_g": 0.65,
+    "angle_deg": 0
+  },
+  "8 12③B群_7_動画": {
+    "ind": 7,
+    "date": "8/12",
+    "day": 8,
+    "term": 3,
+    "stress": "応力B（0°）",
+    "weight_g": 0.6621,
+    "angle_deg": 0
+  },
+  "8 12②B群_4_動画": {
+    "ind": 4,
+    "date": "8/12",
+    "day": 8,
+    "term": 2,
+    "stress": "応力B（0°）",
+    "weight_g": 0.62,
+    "angle_deg": 0
+  },
+  "8 15②B群_4_動画": {
+    "ind": 4,
+    "date": "8/15",
+    "day": 11,
+    "term": 2,
+    "stress": "応力B（90°）",
+    "weight_g": 0.624,
+    "angle_deg": 90
+  },
+  "8 15③B群_7_動画": {
+    "ind": 7,
+    "date": "8/15",
+    "day": 11,
+    "term": 3,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6504,
+    "angle_deg": 90
+  },
+  "8 15①B群_1_動画": {
+    "ind": 1,
+    "date": "8/15",
+    "day": 11,
+    "term": 1,
+    "stress": "応力B（90°）",
+    "weight_g": 0.6478,
+    "angle_deg": 90
+  },
+  "8 9①A群_3_動画": {
+    "ind": 3,
+    "date": "8/9",
+    "day": 5,
+    "term": 1,
+    "stress": "応力A（90°）",
+    "weight_g": 0.4697,
+    "angle_deg": 90
+  },
+  "8 9③A群_9_動画": {
+    "ind": 9,
+    "date": "8/9",
+    "day": 5,
+    "term": 3,
+    "stress": "応力A（90°）",
+    "weight_g": 0.4403,
+    "angle_deg": 90
+  },
+  "8 7③ A群_8_動画": {
+    "ind": 8,
+    "date": "8/7",
+    "day": 3,
+    "term": 3,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5304,
+    "angle_deg": 0
+  },
+  "8 15①A群_3_動画": {
+    "ind": 3,
+    "date": "8/15",
+    "day": 11,
+    "term": 1,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5222,
+    "angle_deg": 90
+  },
+  "8 6① A群_3_動画": {
+    "ind": 3,
+    "date": "8/6",
+    "day": 2,
+    "term": 1,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5406,
+    "angle_deg": 0
+  },
+  "8 15③A群_9_動画": {
+    "ind": 9,
+    "date": "8/15",
+    "day": 11,
+    "term": 3,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5325,
+    "angle_deg": 90
+  },
+  "8 9②A群_6_動画": {
+    "ind": 6,
+    "date": "8/9",
+    "day": 5,
+    "term": 2,
+    "stress": "応力A（90°）",
+    "weight_g": 0.4533,
+    "angle_deg": 90
+  },
+  "8 5③ A群_7_動画": {
+    "ind": 7,
+    "date": "8/5",
+    "day": 1,
+    "term": 3,
+    "stress": "応力A（0°）",
+    "weight_g": 0.4869,
+    "angle_deg": 0
+  },
+  "8 8①A群_1_動画MOV": {
+    "ind": 1,
+    "date": "8/8",
+    "day": 4,
+    "term": 1,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5692,
+    "angle_deg": 90
+  },
+  "8 15②A群_6_動画": {
+    "ind": 6,
+    "date": "8/15",
+    "day": 11,
+    "term": 2,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5207,
+    "angle_deg": 90
+  },
+  "8 6② A群_6_動画": {
+    "ind": 6,
+    "date": "8/6",
+    "day": 2,
+    "term": 2,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5402,
+    "angle_deg": 0
+  },
+  "8 11③A群_7_動画": {
+    "ind": 7,
+    "date": "8/11",
+    "day": 7,
+    "term": 3,
+    "stress": "応力A（0°）",
+    "weight_g": 0.4318,
+    "angle_deg": 0
+  },
+  "8 7① A群_2_動画": {
+    "ind": 2,
+    "date": "8/7",
+    "day": 3,
+    "term": 1,
+    "stress": "応力A（0°）",
+    "weight_g": 0.595,
+    "angle_deg": 0
+  },
+  "8 10①A群_2_動画": {
+    "ind": 2,
+    "date": "8/10",
+    "day": 6,
+    "term": 1,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5301,
+    "angle_deg": 90
+  },
+  "8 5② A群_4_動画": {
+    "ind": 4,
+    "date": "8/5",
+    "day": 1,
+    "term": 2,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5187,
+    "angle_deg": 0
+  },
+  "8 12②A群_6_動画": {
+    "ind": 6,
+    "date": "8/12",
+    "day": 8,
+    "term": 2,
+    "stress": "応力A（0°）",
+    "weight_g": 0.545,
+    "angle_deg": 0
+  },
+  "8 17②A群_4_動画": {
+    "ind": 4,
+    "date": "8/17",
+    "day": 13,
+    "term": 2,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5551,
+    "angle_deg": 0
+  },
+  "8 10③A群_8_動画": {
+    "ind": 8,
+    "date": "8/10",
+    "day": 6,
+    "term": 3,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5257,
+    "angle_deg": 90
+  },
+  "8 11①A群_1_動画": {
+    "ind": 1,
+    "date": "8/11",
+    "day": 7,
+    "term": 1,
+    "stress": "応力A（0°）",
+    "weight_g": 0.4023,
+    "angle_deg": 0
+  },
+  "8 8③A群_7_動画": {
+    "ind": 7,
+    "date": "8/8",
+    "day": 4,
+    "term": 3,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5316,
+    "angle_deg": 90
+  },
+  "8 13②A群_5_動画": {
+    "ind": 5,
+    "date": "8/13",
+    "day": 9,
+    "term": 2,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5587,
+    "angle_deg": 0
+  },
+  "8 14①A群_1_動画": {
+    "ind": 1,
+    "date": "8/14",
+    "day": 10,
+    "term": 1,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5372,
+    "angle_deg": 90
+  },
+  "8 6③ A群_9_動画": {
+    "ind": 9,
+    "date": "8/6",
+    "day": 2,
+    "term": 3,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5583,
+    "angle_deg": 0
+  },
+  "8 16②A群_5_動画": {
+    "ind": 5,
+    "date": "8/16",
+    "day": 12,
+    "term": 2,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5231,
+    "angle_deg": 90
+  },
+  "8 14③A群_7_動画": {
+    "ind": 7,
+    "date": "8/14",
+    "day": 10,
+    "term": 3,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5011,
+    "angle_deg": 90
+  },
+  "8 11②A群_4_動画": {
+    "ind": 4,
+    "date": "8/11",
+    "day": 7,
+    "term": 2,
+    "stress": "応力A（0°）",
+    "weight_g": 0.4249,
+    "angle_deg": 0
+  },
+  "8 5① A群_1_動画": {
+    "ind": 1,
+    "date": "8/5",
+    "day": 1,
+    "term": 1,
+    "stress": "応力A（0°）",
+    "weight_g": 0.4176,
+    "angle_deg": 0
+  },
+  "8 17③A群_7_動画": {
+    "ind": 7,
+    "date": "8/17",
+    "day": 13,
+    "term": 3,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5496,
+    "angle_deg": 0
+  },
+  "8 12③A群_9_動画": {
+    "ind": 9,
+    "date": "8/12",
+    "day": 8,
+    "term": 3,
+    "stress": "応力A（0°）",
+    "weight_g": 0.534,
+    "angle_deg": 0
+  },
+  "8 16①A群_2_動画": {
+    "ind": 2,
+    "date": "8/16",
+    "day": 12,
+    "term": 1,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5408,
+    "angle_deg": 90
+  },
+  "8 12①A群_3_動画": {
+    "ind": 3,
+    "date": "8/12",
+    "day": 8,
+    "term": 1,
+    "stress": "応力A（0°）",
+    "weight_g": 0.552,
+    "angle_deg": 0
+  },
+  "8 8②A群_4_動画": {
+    "ind": 4,
+    "date": "8/8",
+    "day": 4,
+    "term": 2,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5791,
+    "angle_deg": 90
+  },
+  "8 17①A群_1_動画": {
+    "ind": 1,
+    "date": "8/17",
+    "day": 13,
+    "term": 1,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5221,
+    "angle_deg": 0
+  },
+  "8 16③A群_8_動画": {
+    "ind": 8,
+    "date": "8/16",
+    "day": 12,
+    "term": 3,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5509,
+    "angle_deg": 90
+  },
+  "8 10②A群_5_動画": {
+    "ind": 5,
+    "date": "8/10",
+    "day": 6,
+    "term": 2,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5257,
+    "angle_deg": 90
+  },
+  "8 13③A群_8_動画": {
+    "ind": 8,
+    "date": "8/13",
+    "day": 9,
+    "term": 3,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5807,
+    "angle_deg": 0
+  },
+  "8 14②A群_4_動画": {
+    "ind": 4,
+    "date": "8/14",
+    "day": 10,
+    "term": 2,
+    "stress": "応力A（90°）",
+    "weight_g": 0.5668,
+    "angle_deg": 90
+  },
+  "8 13①A群_2_動画": {
+    "ind": 2,
+    "date": "8/13",
+    "day": 9,
+    "term": 1,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5549,
+    "angle_deg": 0
+  },
+  "8 7② A群_5_動画": {
+    "ind": 5,
+    "date": "8/7",
+    "day": 3,
+    "term": 2,
+    "stress": "応力A（0°）",
+    "weight_g": 0.5464,
+    "angle_deg": 0
+  },
+  "8 9①C群_2_動画": {
+    "ind": 2,
+    "date": "8/9",
+    "day": 5,
+    "term": 1,
+    "stress": "応力C（90°）",
+    "weight_g": 0.4214,
+    "angle_deg": 90
+  },
+  "8 8② C群_6_動画": {
+    "ind": 6,
+    "date": "8/8",
+    "day": 4,
+    "term": 2,
+    "stress": "応力C（90°）",
+    "weight_g": 0.6015,
+    "angle_deg": 90
+  },
+  "8 15②C群_5_動画": {
+    "ind": 5,
+    "date": "8/15",
+    "day": 11,
+    "term": 2,
+    "stress": "応力C（90°）",
+    "weight_g": 0.5609,
+    "angle_deg": 90
+  },
+  "8 13②C群_4_動画": {
+    "ind": 4,
+    "date": "8/13",
+    "day": 9,
+    "term": 2,
+    "stress": "応力C（0°）",
+    "weight_g": 0.5666,
+    "angle_deg": 0
+  },
+  "8 8③ C群_9_動画": {
+    "ind": 9,
+    "date": "8/8",
+    "day": 4,
+    "term": 3,
+    "stress": "応力C（90°）",
+    "weight_g": 0.6304,
+    "angle_deg": 90
+  },
+  "8 12②C群_5_動画": {
+    "ind": 5,
+    "date": "8/12",
+    "day": 8,
+    "term": 2,
+    "stress": "応力C（0°）",
+    "weight_g": 0.5588,
+    "angle_deg": 0
+  },
+  "8 13③C群_7_動画": {
+    "ind": 7,
+    "date": "8/13",
+    "day": 9,
+    "term": 3,
+    "stress": "応力C（0°）",
+    "weight_g": 0.5726,
+    "angle_deg": 0
+  },
+  "8 13①C群_1_動画": {
+    "ind": 1,
+    "date": "8/13",
+    "day": 9,
+    "term": 1,
+    "stress": "応力C（0°）",
+    "weight_g": 0.5751,
+    "angle_deg": 0
+  },
+  "8 5③ C群_9_動画": {
+    "ind": 9,
+    "date": "8/5",
+    "day": 1,
+    "term": 3,
+    "stress": "応力C（0°）",
+    "weight_g": 0.3436,
+    "angle_deg": 0
+  },
+  "8 8① C群_3_動画": {
+    "ind": 3,
+    "date": "8/8",
+    "day": 4,
+    "term": 1,
+    "stress": "応力C（90°）",
+    "weight_g": 0.6475,
+    "angle_deg": 90
+  },
+  "8 6① C群_2_動画": {
+    "ind": 2,
+    "date": "8/6",
+    "day": 2,
+    "term": 1,
+    "stress": "応力C（0°）",
+    "weight_g": 0.708,
+    "angle_deg": 0
+  },
+  "8 6② C群_5_動画": {
+    "ind": 5,
+    "date": "8/6",
+    "day": 2,
+    "term": 2,
+    "stress": "応力C（0°）",
+    "weight_g": 0.6701,
+    "angle_deg": 0
+  },
+  "8 6③ C群_8_動画": {
+    "ind": 8,
+    "date": "8/6",
+    "day": 2,
+    "term": 3,
+    "stress": "応力C（0°）",
+    "weight_g": 0.6443,
+    "angle_deg": 0
+  },
+  "8 7③ C群_7_動画": {
+    "ind": 7,
+    "date": "8/7",
+    "day": 3,
+    "term": 3,
+    "stress": "応力C（0°）",
+    "weight_g": 0.7346,
+    "angle_deg": 0
+  },
+  "8 7① C群_1_動画": {
+    "ind": 1,
+    "date": "8/7",
+    "day": 3,
+    "term": 1,
+    "stress": "応力C（0°）",
+    "weight_g": 0.7406,
+    "angle_deg": 0
+  },
+  "8 7② C群_4_動画": {
+    "ind": 4,
+    "date": "8/7",
+    "day": 3,
+    "term": 2,
+    "stress": "応力C（0°）",
+    "weight_g": 0.7058,
+    "angle_deg": 0
+  },
+  "8 9②B群_5_動画": {
+    "ind": 5,
+    "date": "8/9",
+    "day": 5,
+    "term": 2,
+    "stress": "応力C（90°）",
+    "weight_g": 0.4757,
+    "angle_deg": 90
+  },
+  "8 9③B群_8_動画": {
+    "ind": 8,
+    "date": "8/9",
+    "day": 5,
+    "term": 3,
+    "stress": "応力C（90°）",
+    "weight_g": 0.5519,
+    "angle_deg": 90
+  },
+  "8 10①C群_1_動画": {
+    "ind": 1,
+    "date": "8/10",
+    "day": 6,
+    "term": 1,
+    "stress": "応力C（90°）",
+    "weight_g": 0.5488,
+    "angle_deg": 90
+  },
+  "8 10③C群_7_動画": {
+    "ind": 7,
+    "date": "8/10",
+    "day": 6,
+    "term": 3,
+    "stress": "応力C（90°）",
+    "weight_g": 0.5502,
+    "angle_deg": 90
+  },
+  "8 10②C群_4_動画": {
+    "ind": 4,
+    "date": "8/10",
+    "day": 6,
+    "term": 2,
+    "stress": "応力C（90°）",
+    "weight_g": 0.5384,
+    "angle_deg": 90
+  },
+  "8 17②C群_6_動画": {
+    "ind": 6,
+    "date": "8/17",
+    "day": 13,
+    "term": 2,
+    "stress": "応力C（0°）",
+    "weight_g": 0.5231,
+    "angle_deg": 0
+  },
+  "8 17①C群_3_動画": {
+    "ind": 3,
+    "date": "8/17",
+    "day": 13,
+    "term": 1,
+    "stress": "応力C（0°）",
+    "weight_g": 0.5227,
+    "angle_deg": 0
+  },
+  "8 17③C群_9_動画": {
+    "ind": 9,
+    "date": "8/17",
+    "day": 13,
+    "term": 3,
+    "stress": "応力C（0°）",
+    "weight_g": 0.5484,
+    "angle_deg": 0
+  },
+  "8 16②C群_4_動画": {
+    "ind": 4,
+    "date": "8/16",
+    "day": 12,
+    "term": 2,
+    "stress": "応力C（90°）",
+    "weight_g": 0.6405,
+    "angle_deg": 90
+  },
+  "8 16①C群_1_動画": {
+    "ind": 1,
+    "date": "8/16",
+    "day": 12,
+    "term": 1,
+    "stress": "応力C（90°）",
+    "weight_g": 0.6271,
+    "angle_deg": 90
+  },
+  "8 16③C群_7_動画": {
+    "ind": 7,
+    "date": "8/16",
+    "day": 12,
+    "term": 3,
+    "stress": "応力C（90°）",
+    "weight_g": 0.6582,
+    "angle_deg": 90
+  },
+  "8 11①C群_3_動画": {
+    "ind": 3,
+    "date": "8/11",
+    "day": 7,
+    "term": 1,
+    "stress": "応力C（0°）",
+    "weight_g": 0.4287,
+    "angle_deg": 0
+  },
+  "8 11③C群_9_動画": {
+    "ind": 9,
+    "date": "8/11",
+    "day": 7,
+    "term": 3,
+    "stress": "応力C（0°）",
+    "weight_g": 0.4331,
+    "angle_deg": 0
+  },
+  "8 11②C群_6_動画": {
+    "ind": 6,
+    "date": "8/11",
+    "day": 7,
+    "term": 2,
+    "stress": "応力C（0°）",
+    "weight_g": 0.4009,
+    "angle_deg": 0
+  },
+  "8 5② C群_6_動画": {
+    "ind": 6,
+    "date": "8/5",
+    "day": 1,
+    "term": 2,
+    "stress": "応力C（0°）",
+    "weight_g": 0.3136,
+    "angle_deg": 0
+  },
+  "8 5① C群_3_動画": {
+    "ind": 3,
+    "date": "8/5",
+    "day": 1,
+    "term": 1,
+    "stress": "応力C（0°）",
+    "weight_g": 0.4479,
+    "angle_deg": 0
+  },
+  "8 14③C群_9_動画": {
+    "ind": 9,
+    "date": "8/14",
+    "day": 10,
+    "term": 3,
+    "stress": "応力C（90°）",
+    "weight_g": 0.5302,
+    "angle_deg": 90
+  },
+  "8 14①C群_3_動画": {
+    "ind": 3,
+    "date": "8/14",
+    "day": 10,
+    "term": 1,
+    "stress": "応力C（90°）",
+    "weight_g": 0.5345,
+    "angle_deg": 90
+  },
+  "8 14②C群_6_動画": {
+    "ind": 6,
+    "date": "8/14",
+    "day": 10,
+    "term": 2,
+    "stress": "応力C（90°）",
+    "weight_g": 0.585,
+    "angle_deg": 90
+  },
+  "8 12①C群_2_動画": {
+    "ind": 2,
+    "date": "8/12",
+    "day": 8,
+    "term": 1,
+    "stress": "応力C（0°）",
+    "weight_g": 0.5407,
+    "angle_deg": 0
+  },
+  "8 12③C群_8_動画": {
+    "ind": 8,
+    "date": "8/12",
+    "day": 8,
+    "term": 3,
+    "stress": "応力C（0°）",
+    "weight_g": 0.5665,
+    "angle_deg": 0
+  },
+  "8 15③C群_8_動画": {
+    "ind": 8,
+    "date": "8/15",
+    "day": 11,
+    "term": 3,
+    "stress": "応力C（90°）",
+    "weight_g": 0.5386,
+    "angle_deg": 90
+  },
+  "8 15①C群_2_動画": {
+    "ind": 2,
+    "date": "8/15",
+    "day": 11,
+    "term": 1,
+    "stress": "応力C（90°）",
+    "weight_g": 0.5465,
+    "angle_deg": 90
+  }
+}

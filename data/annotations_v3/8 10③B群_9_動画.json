@@ -1,0 +1,236 @@
+{
+  "video": "8 10③B群_9_動画",
+  "ind_no": 9,
+  "duration_sec": 306.36000524382314,
+  "start_sec": 0,
+  "end_frame": null,
+  "edge_pts": [
+    [
+      288.57142857142856,
+      931.5714285714286
+    ],
+    [
+      407.42857142857144,
+      719.0
+    ],
+    [
+      567.4285714285714,
+      659.5714285714287
+    ],
+    [
+      780.0,
+      789.8571428571429
+    ],
+    [
+      853.1428571428571,
+      933.8571428571429
+    ],
+    [
+      770.8571428571429,
+      1116.7142857142858
+    ],
+    [
+      626.8571428571429,
+      1219.5714285714284
+    ],
+    [
+      414.2857142857143,
+      1185.2857142857142
+    ]
+  ],
+  "circle": {
+    "cx": 563.4474198609853,
+    "cy": 945.878843860234,
+    "r": 278.29116436752446
+  },
+  "coral_diam_px": 556.5823287350489,
+  "mm_per_px": 0.092385,
+  "slit_pts": [
+    [
+      576.5714285714286,
+      943.0
+    ],
+    [
+      512.5714285714286,
+      943.0
+    ],
+    [
+      640.5714285714286,
+      943.0
+    ]
+  ],
+  "food_init": [
+    622.2857142857143,
+    732.7142857142858
+  ],
+  "frame_data": {
+    "0": {
+      "vx": 617.3762525997353,
+      "vy": 730.8226174190606,
+      "area": 14985.5,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "1": {
+      "vx": 617.8831869009584,
+      "vy": 730.5683129215477,
+      "area": 15024.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "2": {
+      "vx": 615.1391177252192,
+      "vy": 729.8228917530339,
+      "area": 15052.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "3": {
+      "vx": 615.9753143664645,
+      "vy": 730.136179467647,
+      "area": 15096.5,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "4": {
+      "vx": 615.3393576313352,
+      "vy": 729.6236487164899,
+      "area": 14939.5,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "5": {
+      "vx": 616.1523539620817,
+      "vy": 729.4218348381994,
+      "area": 15173.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "6": {
+      "vx": 615.8701846965699,
+      "vy": 729.8174362357081,
+      "area": 15160.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "7": {
+      "vx": 616.2207898370616,
+      "vy": 730.7520574426953,
+      "area": 15087.5,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "8": {
+      "vx": 615.1105084968609,
+      "vy": 736.7547250435525,
+      "area": 15211.5,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "9": {
+      "vx": 610.4534586663174,
+      "vy": 744.5114197126513,
+      "area": 15266.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "10": {
+      "vx": 610.3964508108346,
+      "vy": 760.3167315774419,
+      "area": 15149.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "11": {
+      "vx": 609.3299542963589,
+      "vy": 764.1178005934976,
+      "area": 15389.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "12": {
+      "vx": 608.0943133932838,
+      "vy": 774.9894543637865,
+      "area": 15346.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "13": {
+      "vx": 606.1190327630181,
+      "vy": 788.6067781025254,
+      "area": 15225.5,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "14": {
+      "vx": 647.1185069512221,
+      "vy": 792.7547660875789,
+      "area": 15369.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "15": {
+      "vx": 640.9398646603537,
+      "vy": 806.5137717819,
+      "area": 15418.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "16": {
+      "vx": 635.4741431408098,
+      "vy": 825.9828520245187,
+      "area": 15444.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "17": {
+      "vx": 631.9811866235167,
+      "vy": 838.7973354908306,
+      "area": 15450.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "18": {
+      "vx": 630.5745410378778,
+      "vy": 849.360709832753,
+      "area": 15506.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "19": {
+      "vx": 627.5068808807528,
+      "vy": 859.9455290277156,
+      "area": 15623.0,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    },
+    "20": {
+      "vx": 623.428470911824,
+      "vy": 871.5435549727615,
+      "area": 15633.5,
+      "source": "auto",
+      "confidence": "high",
+      "excluded": false
+    }
+  }
+}

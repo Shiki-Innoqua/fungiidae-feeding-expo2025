@@ -1,0 +1,119 @@
+{
+  "1": {
+    "radius_px_orig": 756.54,
+    "circle_center_orig": [
+      1474.4,
+      2167.5
+    ],
+    "n_circ_pts": 8,
+    "grid_dist_px_disp": 21.1,
+    "grid_mm": 5.0,
+    "px_per_mm_orig": 18.9011,
+    "radius_mm": 40.03,
+    "source_photo": "ind1.jpg"
+  },
+  "2": {
+    "radius_px_orig": 604.69,
+    "circle_center_orig": [
+      2522.8,
+      1495.2
+    ],
+    "n_circ_pts": 8,
+    "grid_dist_px_disp": 27.02,
+    "grid_mm": 5.0,
+    "px_per_mm_orig": 18.1564,
+    "radius_mm": 33.3,
+    "source_photo": "ind2.jpg"
+  },
+  "3": {
+    "radius_px_orig": 546.78,
+    "circle_center_orig": [
+      846.5,
+      2646.7
+    ],
+    "n_circ_pts": 8,
+    "grid_dist_px_disp": 20.0,
+    "grid_mm": 5.0,
+    "px_per_mm_orig": 17.92,
+    "radius_mm": 30.51,
+    "source_photo": "ind3.jpg"
+  },
+  "4": {
+    "radius_px_orig": 586.87,
+    "circle_center_orig": [
+      1241.6,
+      2351.5
+    ],
+    "n_circ_pts": 8,
+    "grid_dist_px_disp": 19.03,
+    "grid_mm": 5.0,
+    "px_per_mm_orig": 17.0476,
+    "radius_mm": 34.43,
+    "source_photo": "ind4.jpg"
+  },
+  "5": {
+    "radius_px_orig": 575.02,
+    "circle_center_orig": [
+      1391.2,
+      2616.6
+    ],
+    "n_circ_pts": 8,
+    "grid_dist_px_disp": 18.25,
+    "grid_mm": 5.0,
+    "px_per_mm_orig": 16.3505,
+    "radius_mm": 35.17,
+    "source_photo": "ind5.jpg"
+  },
+  "6": {
+    "radius_px_orig": 628.46,
+    "circle_center_orig": [
+      1260.6,
+      2542.0
+    ],
+    "n_circ_pts": 8,
+    "grid_dist_px_disp": 21.02,
+    "grid_mm": 5.0,
+    "px_per_mm_orig": 18.8373,
+    "radius_mm": 33.36,
+    "source_photo": "ind6.jpg"
+  },
+  "7": {
+    "radius_px_orig": 576.33,
+    "circle_center_orig": [
+      1190.5,
+      2317.1
+    ],
+    "n_circ_pts": 8,
+    "grid_dist_px_disp": 23.0,
+    "grid_mm": 5.0,
+    "px_per_mm_orig": 20.608,
+    "radius_mm": 27.97,
+    "source_photo": "ind7.jpg"
+  },
+  "8": {
+    "radius_px_orig": 933.29,
+    "circle_center_orig": [
+      2028.4,
+      1668.2
+    ],
+    "n_circ_pts": 8,
+    "grid_dist_px_disp": 38.12,
+    "grid_mm": 5.0,
+    "px_per_mm_orig": 25.6155,
+    "radius_mm": 36.43,
+    "source_photo": "ind8.jpg"
+  },
+  "9": {
+    "radius_px_orig": 622.02,
+    "circle_center_orig": [
+      1285.3,
+      2424.7
+    ],
+    "n_circ_pts": 8,
+    "grid_dist_px_disp": 27.0,
+    "grid_mm": 5.0,
+    "px_per_mm_orig": 24.192,
+    "radius_mm": 25.71,
+    "source_photo": "ind9.jpg"
+  }
+}
